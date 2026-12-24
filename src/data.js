@@ -61,7 +61,7 @@ export const projects = [
     description: 'A full-stack web app that solves a real problem. Describe what it does and why it matters.',
     tech: ['Flask', 'Node.js', 'MongoDB'],
     github: 'https://github.com/arunnatarajan026-cloud/AI-Powered-Job-and-Career-research-assistant',
-    demo: '',
+    demo: 'https://ai-career-research-assistant-dbp9.onrender.com/login',
   },
 ]
 
