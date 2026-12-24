@@ -59,7 +59,7 @@ export const projects = [
   {
     title: 'AI-Powered-Job-and-Career-research-assistant',
     description: 'A full-stack web app that solves a real problem. Describe what it does and why it matters.',
-    tech: ['Flask', 'Node.js', 'MongoDB'],
+    tech: ['Flask', 'Python', 'Gemini AI', 'Docker'],
     github: 'https://github.com/arunnatarajan026-cloud/AI-Powered-Job-and-Career-research-assistant',
     demo: 'https://ai-career-research-assistant-dbp9.onrender.com/login',
   },
